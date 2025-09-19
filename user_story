@@ -1,0 +1,26 @@
+---
+name: User Story
+about: Template for creating user stories
+title: ''
+labels: ''
+assignees: ''
+
+---
+
+## User Story
+As a [type of user]
+I need [some feature]
+So that [benefit]
+
+## Acceptance Criteria
+Given [context]
+When [action]
+Then [expected result]
+
+## Estimate
+Story Points: 
+
+## Labels
+- [ ] Product Backlog
+- [ ] Sprint Backlog
+- [ ] Technical Debt
